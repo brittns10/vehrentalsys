@@ -11,3 +11,5 @@ This is a vehicle rental application with a database connection using Python, tk
 -Tkinter
 -Sqlite
 -Requests
+
+<img width="1470" height="956" alt="Rental_proj_screnshot" src="https://github.com/user-attachments/assets/704b6226-f5f3-449c-8a50-9460d72164ea" />
